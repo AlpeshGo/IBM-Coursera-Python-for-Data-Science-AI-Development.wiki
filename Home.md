@@ -2,9 +2,10 @@
 ## Module 1 Graded Quiz
 _**Question 1**_
 _**What is the value of x after the following lines of code?**_
-_**x=1**_
-_**x=x+1**_
-
+```
+x=1
+x=x+1
+```
 * 1
 * **2**
 * 4
@@ -13,7 +14,9 @@ _**x=x+1**_
 
 _**Question 2**_
 _**What is the result of the following operation**_
-_**3+2*2 ?**_
+```
+3+2*2 ?
+```
 
 * 3
 * **7**
@@ -23,8 +26,9 @@ _**3+2*2 ?**_
 
 _**Question 3**_
 _**What is the result of the following code segment:**_
-_**type(int(12.3))**_
-
+```
+type(int(12.3))
+```
 * str
 * **int**
 * float 
@@ -33,8 +37,9 @@ _**type(int(12.3))**_
 
 _**Question 4**_
 _**What is the result of the following code segment:**_
-_**int(True)**_
-
+```
+int(True)
+```
 * **1**
 * 0
 * error
@@ -42,8 +47,10 @@ _**int(True)**_
 ***
 
 _**Question 5**_
-_**In Python, what is the result of the following operation: '1'+'2' ?**_
-
+_**In Python, what is the result of the following operation:**_ 
+```
+'1'+'2' ?
+```
 * 3
 * '3'
 * **'12'**
@@ -51,7 +58,10 @@ _**In Python, what is the result of the following operation: '1'+'2' ?**_
 ***
 
 _**Question 6**_
-_**What is the result of the following: 'hello'.upper() ?**_
+_**What is the result of the following:**_ 
+```
+'hello'.upper() ?
+```
 * **'HELLO'** 
 * 'Hello'
 * 'hello'
@@ -60,14 +70,19 @@ _**What is the result of the following: 'hello'.upper() ?**_
 
 _**Question 7**_
 _**What is the result of the following :**_
-_**str(1)+str(1) ?**_
+```
+str(1)+str(1) ?
+```
 * **'11'**
 * 2
 
 ***
 
 _**Question 8**_
-_**What is the result of the following: "123".replace("12", "ab") ?**_
+_**What is the result of the following:**_ 
+```
+"123".replace("12", "ab") ?
+```
 * **'ab3'**
 * '123ab'
 
@@ -75,7 +90,9 @@ _**What is the result of the following: "123".replace("12", "ab") ?**_
 
 _**Question 9**_
 _**In Python 3, what is the type of the variable x after the following: **_
-_**x=2/2 ?**_
+````
+x=2/2 ?
+```
 * **float**
 * int
 
@@ -84,7 +101,7 @@ _**x=2/2 ?**_
 ## Module 2 Graded Quiz
 
 _**Question 1**_
-_**Consider the tuple A=((1),[2,3],[4]), that contains a tuple and list. What is the result of the following operation A[2] ?**_
+_**Consider the tuple `A=((1),[2,3],[4])`, that contains a tuple and list. What is the result of the following operation `A[2]` ?**_
 
 * **[4]**
 * [2,3]
@@ -93,7 +110,7 @@ _**Consider the tuple A=((1),[2,3],[4]), that contains a tuple and list. What is
 ***
 
 _**Question 2**_
-_**Consider the tuple A=((11,12),[21,22]), that contains a tuple and list. What is the result of the following operation A[0][1]?**_
+_**Consider the tuple `A=((11,12),[21,22])`, that contains a tuple and list. What is the result of the following operation `A[0][1]`?**_
 
 * 21
 * 11
@@ -109,8 +126,8 @@ _**The method append does the following:**_
 ***
 
 _**Question 4**_
-_**Consider the following list : A=["hard rock",10,1.2]**_
-_**What will list A contain affter the following command is run: del(A[1]) ?**_
+_**Consider the following list : `A=["hard rock",10,1.2]`**_
+_**What will list A contain affter the following command is run: `del(A[1])` ?**_
 
 * [10,1.2]
 * **["hard rock",1.2]**
@@ -119,7 +136,7 @@ _**What will list A contain affter the following command is run: del(A[1]) ?**_
 ***
 
 _**Question 5**_
-_**If A is a list what does the following syntax do: B=A[:] ?**_
+_**If A is a list what does the following syntax do: `B=A[:]` ?**_
 
 * assigns list A to list B
 * **variable B references a new copy or clone of the original list A**
@@ -127,7 +144,7 @@ _**If A is a list what does the following syntax do: B=A[:] ?**_
 ***
 
 _**Question 6**_
-_**What is the result of the following: len(("disco",10,1.2, "hard rock",10)) ?**_
+_**What is the result of the following: `len(("disco",10,1.2, "hard rock",10))` ?**_
 
 * **5**
 * 6
@@ -137,7 +154,9 @@ _**What is the result of the following: len(("disco",10,1.2, "hard rock",10)) ?*
 
 _**Question 7**_
 _**Consider the following dictionary:**_
-_**{ "The Bodyguard":"1992", "Saturday Night Fever":"1977"} **_
+```
+{ "The Bodyguard":"1992", "Saturday Night Fever":"1977"}
+```
 _**select  the keys**_ 
 
 * "1992"
@@ -148,7 +167,7 @@ _**select  the keys**_
 ***
 
 _**Question 8**_
-_**The variable  release_year_dict is a Python Dictionary, what is the result of applying the following method: release_year_dict.values() ?**_
+_**The variable  release_year_dict is a Python Dictionary, what is the result of applying the following method: `release_year_dict.values()` ?**_
 
 * retrieve the keys of the dictionary
 * **retrieves, the values of the dictionary**
@@ -156,7 +175,7 @@ _**The variable  release_year_dict is a Python Dictionary, what is the result of
 ***
 
 _**Question 9**_
-_**Consider the Set: V={'A','B'}, what is the result of V.add('C')?**_
+_**Consider the Set: `V={'A','B'}`, what is the result of `V.add('C')`?**_
 * error 
 * {'A','B'}
 * **{'A','B','C'}**
@@ -164,6 +183,168 @@ _**Consider the Set: V={'A','B'}, what is the result of V.add('C')?**_
 ***
 
 **Question 10**
-**What is the result of the following: '1' in {'1','2'} ?**
+**What is the result of the following: `'1' in {'1','2'}` ?**
 * **True**
 * False
+
+***
+## Module 3 Graded Quiz
+_**Question 1**_
+_**What is the output of the following code?**_
+```
+x="Go"
+if(x=="Go"):
+    print('Go ')
+else:
+    print('Stop')
+print('Mike')
+
+```
+* **Go Mike**
+* Mike
+* Stop Mike
+
+***
+
+_**Question 2**_
+_**What is the result of the following lines of code?**_
+```
+12
+x=1
+x>-5
+```
+* **True**
+* False
+
+***
+
+_**Question 3**_
+_**What is the output of the following few lines of code?**_
+```
+x=0
+while(x<2):
+    print(x)
+    x=x+1   
+```
+* **0**
+  **1**
+
+
+* 0
+  1
+  2
+
+
+* 0
+  1
+  3
+  4
+
+***
+Question 4
+What is the result of running the following lines of code ?
+```
+class Points(object):
+  def __init__(self,x,y):
+
+    self.x=x
+    self.y=y
+
+  def print_point(self):
+
+    print('x=',self.x,' y=',self.y)
+p1=Points(1,2)
+p1.print_point()
+```
+* x=1; 
+* **x=1 y=2**
+* y=2
+
+***
+_**Question 5**_
+_**What is the output of the following few lines of code?**_
+```
+for i,x in enumerate(['A','B','C']):
+    print(i+1,x)
+```
+* **1 A**
+  **2 B**
+  **3 C**
+
+* 0 A
+  1 B
+  2 C
+
+* 0 AA
+  1 BB
+  2 CC
+
+***
+
+_**Question 6**_
+_**What is the result of running the following lines of code ?**_
+```
+class Points(object):
+  def __init__(self,x,y):
+    self.x=x
+    self.y=y
+
+  def print_point(self):
+    print('x=',self.x,' y=',self.y)
+p2=Points(1,2)
+p2.x=2
+p2.print_point()
+```
+* **x=2 y=2**
+* x=1 y=2
+* x=1 y=1
+
+***
+_**Question 7**_
+_**Consider the function delta, when will the function return a value of 1?**_
+```
+def delta(x):
+  if x==0:
+    y=1
+  else:
+    y=0
+  return(y)
+```
+* When the input is anything but 0
+* When the input is 1
+* Never
+* **When the input is 0**
+
+***
+
+_**Question 8**_
+_**What is the output of the following lines of code?**_
+```
+a=1
+
+def do(x):
+    return(x+a)
+
+print(do(1))
+```
+* **2**
+* 1
+* NameError: name 'a' is not defined
+
+***
+_**Question 9**_
+_**Write a function name add that takes two parameter a and b, then return the output of  a + b (Do not use any other variable! You do not need to run it. Only write the code about how you define it.)**_
+```
+def add(a,b):
+    return a+b
+```
+
+***
+_**Question 10**_
+_**Why is it best practice to have multiple except statements with each type of error labeled correctly?**_
+
+* Ensure the error is caught so the program will terminate
+* **In order to know what type of error was thrown and the location within the program**
+* To skip over certain blocks of code during execution
+* It is not necessary to label errors
+
