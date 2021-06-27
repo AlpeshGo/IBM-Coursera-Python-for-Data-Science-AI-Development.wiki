@@ -90,7 +90,7 @@ _**What is the result of the following:**_
 
 _**Question 9**_
 _**In Python 3, what is the type of the variable x after the following: **_
-````
+```
 x=2/2 ?
 ```
 * **float**
