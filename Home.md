@@ -473,3 +473,455 @@ _**What function would you use to load a csv file in Pandas?**_
 
 * **pd.read_csv**
 * pd.read_excel
+
+***
+## Module 5 Graded Quiz:
+
+_**Question 1**_
+_**What are the 3 parts to a response message?**_
+* Bookmarks, history, and security
+* HTTP headers, blank line, and body
+* **Start or status line, header, and body**
+* Encoding, body, and cache
+
+***
+
+_**Question 2**_
+_**What is the purpose of this line of code "table_row=table.find_all(name=’tr’)" used in webscraping?**_
+* It will find all of the data within the table marked with a tag “h1”
+* It will find all of the data within the table marked with a tag “a”
+* **It will find all of the data within the table marked with a tag “tr”**
+* It will find all of the data within the table marked with a tag “p”
+
+***
+
+_**Question 3**_
+_**In what data structure do HTTP responses generally return?**_
+* Nested Lists
+* Tuples
+* **Lists**
+* JSON
+
+***
+
+_**Question 4**_
+_**The Python library we used to plot the chart in the lab is**_
+* Plotly
+* **MatPlotLib**
+* PyCoinGecko
+* Pandas
+
+***
+# Final Exam:
+1.
+Question 1
+In Python, if you executed name = 'Lizz', what would be the output of print(name[0:2])?
+
+1 / 1 point
+
+Lizz
+
+
+Li
+
+
+L
+
+Correct
+2.
+Question 2
+When slicing in Python what does the “2” in [::2] specify?
+
+1 / 1 point
+
+It specifies the position to start the slice
+
+
+It specifies the position to end the slice
+
+
+It specifies the step of the slicing
+
+Correct
+3.
+Question 3
+Consider the string Name="ABCDE", what is the result of the following operation Name.find("B") ?
+
+1 / 1 point
+
+0
+
+
+2
+
+
+1
+
+Correct
+4.
+Question 4
+In Python what represents real numbers and is written with a decimal point?
+
+1 / 1 point
+
+str
+
+
+float
+
+
+int
+
+Correct
+5.
+Question 5
+What will happen if you cast a float to an integer?
+
+1 / 1 point
+
+Nothing happens
+
+
+An error will occur
+
+
+It will add a decimal point
+
+Correct
+6.
+Question 6
+What following code segment would produce an output of “0”?
+
+1 / 1 point
+
+1/2
+
+
+1//2
+
+Correct
+7.
+Question 7
+In Python 3 what does regular division always result in?
+
+1 / 1 point
+
+Float
+
+
+Int
+
+Correct
+8.
+Question 8
+A dictionary must have what type of keys?
+
+1 / 1 point
+
+Duplicate
+
+
+Unique
+
+
+Not changeable
+
+Correct
+9.
+Question 9
+What is the syntax to obtain the first element of the tuple?
+
+A=('a','b','c')
+
+1 / 1 point
+
+A[0]
+
+
+A[1]
+
+
+A[:]
+
+Correct
+10.
+Question 10
+What line of code would produce this output: ['1','2','3','4']?
+
+1 / 1 point
+
+'1,2,3,4'.split(':')
+
+
+'1,2,3,4'.join(',')
+
+
+'1,2,3,4'.split(',')
+
+
+'1,2,3,4'.reverse(',')
+
+Correct
+11.
+Question 11
+Lists are:
+
+1 / 1 point
+
+Mutable
+
+
+Not indexed
+
+
+Unordered
+
+
+Not mutable
+
+Correct
+12.
+Question 12
+How do you cast the list A to the set a?
+
+1 / 1 point
+
+a=set(A)
+
+
+a=A.dict()
+
+
+a.set()
+
+Correct
+13.
+Question 13
+What will be the output if x=”7”?
+
+12345
+if(x!=1): 
+ print('Hi') 
+else: 
+ print('Hello') 
+print('Mike') 
+1 / 1 point
+
+Hi
+
+ Mike
+
+
+Hello
+
+ Mike
+
+
+Mike
+
+Correct
+14.
+Question 14
+What statement will execute the remaining code no matter the end result?
+
+1 / 1 point
+
+If
+
+
+Finally
+
+
+While
+
+
+For
+
+Correct
+15.
+Question 15
+What add function would return ‘4’ ?
+
+1 / 1 point
+
+def add(x): return(x+x+x) add('1') 
+
+
+def add(x): return(x+x) add('4') 
+
+
+def add(x): return(x+x) add(2) 
+
+Correct
+16.
+Question 16
+What method organizes the elements in a given list in a specific descending or ascending order?
+
+1 / 1 point
+
+join()
+
+
+split()
+
+
+replace()
+
+
+sort()
+
+Correct
+17.
+Question 17
+What segment of code would output the following?
+
+3
+
+6
+
+9
+
+1 / 1 point
+
+A=[1,2,3] for a in A: print(3*a) 
+
+
+A=[1,2,3] for a in A: print(2*a) 
+
+
+A=['1','2','3'] for a in A: print(2*a) 
+
+Correct
+18.
+Question 18
+What code segment would output the following?
+
+2
+
+1 / 1 point
+
+for i in range(1,5): if (i!=1): print(i)
+
+
+for i in range(1,5): if (i!=2): print(i)
+
+
+for i in range(1,5): if (i==2): print(i)
+
+Correct
+19.
+Question 19
+What is the width of the rectangle in the class Rectangle?
+
+class Rectangle(object): def __init__(self,width=2,height =3,color='r'): self.height=height self.width=width self.color=color def drawRectangle(self): import matplotlib.pyplot as plt plt.gca().add_patch(plt.Rectangle((0, 0),self.width, self.height ,fc=self.color)) plt.axis('scaled') plt.show() 
+
+1 / 1 point
+
+0
+
+
+2
+
+
+3
+
+Correct
+20.
+Question 20
+What line of code would produce the following: array([0, 0, 0, 0, 0]) ?
+
+1 / 1 point
+
+a=np.array([0,1,0,1,0]) b=np.array([1,0,1,0,1]) a-b
+
+
+a=np.array([0,1,0,1,0]) b=np.array([1,0,1,0,1]) a*b
+
+
+a=np.array([0,1,0,1,0]) b=np.array([1,0,1,0,1]) a+b
+
+Correct
+21.
+Question 21
+What is the result of the following lines of code?
+
+ a=np.array([10,9,8,7,6]) a+1
+
+1 / 1 point
+
+array([9, 8, 7, 6, 5])
+
+
+array([101,91,81,71,61])
+
+
+array([11,10,9,8,7])
+
+Correct
+22.
+Question 22
+What is a two-dimensional data structure?
+
+1 / 1 point
+
+Pandas Dataframe
+
+
+Pandas Series
+
+
+Numpy
+
+Correct
+23.
+Question 23
+Consider the file object: File1.What would the following line of code output?
+
+file1.readline(4) 
+
+0 / 1 point
+
+It would output the first 4 lines from the text file
+
+
+It would output the entire text file
+
+
+It would output the first 4 characters from the text file
+
+Incorrect
+24.
+Question 24
+Consider the following line of code:
+
+ with open("Example.txt","a") as file1:
+
+What mode is the file object in?
+
+1 / 1 point
+
+read
+
+
+append
+
+
+write
+
+Correct
+25.
+Question 25
+What are the 3 parts to a URL?
+
+1 / 1 point
+
+Get, post, and scheme
+
+
+Put, route, and get
+
+
+Scheme, internet address, and route
+
+
+
