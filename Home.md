@@ -348,3 +348,128 @@ _**Why is it best practice to have multiple except statements with each type of 
 * To skip over certain blocks of code during execution
 * It is not necessary to label errors
 
+
+***
+## Module 4 Graded Quiz:
+1.
+Question 1
+What is the result of the following lines of code?
+```
+a=np.array([0,1])
+b=np.array([1,0])
+np.dot(a,b) 
+```
+* **0**
+* 1
+* array([1,1])
+
+***
+
+_**Question 2**_
+_**What is the value of Z after the following code is run?**_
+```
+X=np.array([[1,0],[0,1]])
+Y=np.array([[0,1],[1,0]])
+Z=X+Y
+```
+* **array([[1,1],[1,1]])**
+* array([[1,0],[0,1]])
+* array([[0,1],[1,1]])
+
+***
+_**Question 3**_
+_**What values does the variable  out take if the following lines of code are run?**_
+```
+X=np.array([[1,0,1],[2,2,2]]) 
+out=X[0:2,2]
+out
+```
+* array([1,0])
+* **array([1,2])**
+* array([1,1])
+
+***
+_**Question 4**_
+_**What is the value of  Z after the following code is run?**_
+```
+X=np.array([[1,0],[0,1]])
+Y=np.array([[2,2],[2,2]])
+Z=np.dot(X,Y)
+```
+* **array([[2,2],[2,2]])**
+* array([[2,0],[0,2]])
+* array([[3,2],[2,3]])
+
+***
+_**Question 5**_
+_**Consider the following text file:  Example1.txt:**_
+_**This is line 1**_
+_**This is line 2**_
+_**This is line 3**_
+_**What is the output of the following lines of code?**_
+```
+with open("Example1.txt","r") as file1:
+  
+    FileContent=file1.read()
+    
+    print(FileContent)
+```
+* This is line 1
+  This is line 2
+  This is line 3
+* This is line 1
+* This
+
+***
+_**Question 6**_
+_**Consider the following line of code:**_
+```
+with open(example1,"r") as file1:
+```
+What mode is the file object in?
+* **read**
+* write
+* append
+
+***
+
+**Question 7**
+**What do the following lines of code do?**
+```
+with open("Example.txt","w") as writefile:
+  writefile.write("This is line A\n")
+  writefile.write("This is line B\n")
+```
+* Read the file "Example.txt"
+* **Write to the file “Example.txt”**
+* Append the file "Example.txt"
+
+***
+
+_**Question 8**_
+_**What task do the following lines of code perform?**_
+```
+with open('Example2.txt','r') as readfile:
+    with open('Example3.txt','w') as writefile:
+          for line in readfile:
+                writefile.write(line)
+```
+* Print out the content of Example2.txt.
+* Check the mode of the open function for each file object.
+* **Copy the text from Example2.txt to Example3.txt.**
+
+***
+_**Question 9**_
+_**Consider the dataframe df. How would you access the element in the 1st row 3rd column**_
+
+* df.iloc[2,0]
+* df.iloc[1,3]
+* **df.iloc[0,2]**
+
+***
+
+_**Question 10**_
+_**What function would you use to load a csv file in Pandas?**_
+
+* **pd.read_csv**
+* pd.read_excel
