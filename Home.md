@@ -513,349 +513,196 @@ _**The Python library we used to plot the chart in the lab is**_
 
 ***
 # Final Exam:
-1.
-Question 1
-In Python, if you executed name = 'Lizz', what would be the output of print(name[0:2])?
+_**Question 1**_
+_**In Python, if you executed name = 'Lizz', what would be the output of print(name[0:2])?**_
+* Lizz
+* **Li**
+* L
 
-1 / 1 point
+***
 
-Lizz
+_**Question 2**_
+_**When slicing in Python what does the “2” in [::2] specify?**_
+* It specifies the position to start the slice
+* It specifies the position to end the slice
+* **It specifies the step of the slicing**
 
+***
 
-Li
+_**Question 3**_
+_**Consider the string Name="ABCDE", what is the result of the following operation Name.find("B") ?**_
+* 0
+* 2
+* **1**
 
+***
 
-L
-
-Correct
-2.
-Question 2
-When slicing in Python what does the “2” in [::2] specify?
-
-1 / 1 point
-
-It specifies the position to start the slice
-
-
-It specifies the position to end the slice
-
-
-It specifies the step of the slicing
-
-Correct
-3.
-Question 3
-Consider the string Name="ABCDE", what is the result of the following operation Name.find("B") ?
-
-1 / 1 point
-
-0
-
-
-2
-
-
-1
-
-Correct
-4.
 Question 4
 In Python what represents real numbers and is written with a decimal point?
+* str
+* **float**
+* int
 
-1 / 1 point
+***
+_**Question 5**_
+_**What will happen if you cast a float to an integer?**_
+* Nothing happens
+* An error will occur
+* **It will add a decimal point**
 
-str
+***
 
+_**Question 6**_
+_**What following code segment would produce an output of “0”?**_
+* 1/2
+* **1//2**
 
-float
+***
 
+_**Question 7**_
+_**In Python 3 what does regular division always result in?**_
+* **Float**
+* Int
 
-int
+_**Question 8**_
+_**A dictionary must have what type of keys?**_
+* Duplicate
+* **Unique**
+* Not changeable
 
-Correct
-5.
-Question 5
-What will happen if you cast a float to an integer?
+***
 
-1 / 1 point
-
-Nothing happens
-
-
-An error will occur
-
-
-It will add a decimal point
-
-Correct
-6.
-Question 6
-What following code segment would produce an output of “0”?
-
-1 / 1 point
-
-1/2
-
-
-1//2
-
-Correct
-7.
-Question 7
-In Python 3 what does regular division always result in?
-
-1 / 1 point
-
-Float
-
-
-Int
-
-Correct
-8.
-Question 8
-A dictionary must have what type of keys?
-
-1 / 1 point
-
-Duplicate
-
-
-Unique
-
-
-Not changeable
-
-Correct
-9.
-Question 9
-What is the syntax to obtain the first element of the tuple?
-
+_**Question 9**_
+_**What is the syntax to obtain the first element of the tuple?**_
 A=('a','b','c')
+* **A[0]**
+* A[1]
+* A[:]
 
-1 / 1 point
+***
 
-A[0]
+_**Question 10**_
+_**What line of code would produce this output: ['1','2','3','4']?**_
+* '1,2,3,4'.split(':')
+* '1,2,3,4'.join(',')
+* **'1,2,3,4'.split(',')**
+* '1,2,3,4'.reverse(',')
 
+***
 
-A[1]
+_**Question 11**_
+_**Lists are:**_
+* **Mutable**
+* Not indexed
+* Unordered
+* Not mutable
 
+***
 
-A[:]
+_**Question 12**_
+_**How do you cast the list A to the set a?**_
+*  **a=set(A)**
+*  a=A.dict()
+*  a.set()
 
-Correct
-10.
-Question 10
-What line of code would produce this output: ['1','2','3','4']?
+***
 
-1 / 1 point
-
-'1,2,3,4'.split(':')
-
-
-'1,2,3,4'.join(',')
-
-
-'1,2,3,4'.split(',')
-
-
-'1,2,3,4'.reverse(',')
-
-Correct
-11.
-Question 11
-Lists are:
-
-1 / 1 point
-
-Mutable
-
-
-Not indexed
-
-
-Unordered
-
-
-Not mutable
-
-Correct
-12.
-Question 12
-How do you cast the list A to the set a?
-
-1 / 1 point
-
-a=set(A)
-
-
-a=A.dict()
-
-
-a.set()
-
-Correct
-13.
-Question 13
-What will be the output if x=”7”?
-
-12345
+_**Question 13**_
+_**What will be the output if x=”7”?**_
+```
 if(x!=1): 
  print('Hi') 
 else: 
  print('Hello') 
 print('Mike') 
-1 / 1 point
+```
+* **Hi**
+**Mike**
 
-Hi
-
+* Hello
  Mike
 
+* Mike
 
-Hello
+***
 
- Mike
+_**Question 14**_
+_**What statement will execute the remaining code no matter the end result?**_
+* If
+* For
+* **Finally**
+* While
 
+***
 
-Mike
+_**Question 15**_
+_**What add function would return ‘4’ ?
+* def add(x): return(x+x+x) add('1') 
+* def add(x): return(x+x) add('4') 
+* **def add(x): return(x+x) add(2)** 
 
-Correct
-14.
-Question 14
-What statement will execute the remaining code no matter the end result?
+***
 
-1 / 1 point
+**Question 16**
+**What method organizes the elements in a given list in a specific descending or ascending order?**
+* join()
+* split()
+* replace()
+* **sort()**
 
-If
+***
 
-
-Finally
-
-
-While
-
-
-For
-
-Correct
-15.
-Question 15
-What add function would return ‘4’ ?
-
-1 / 1 point
-
-def add(x): return(x+x+x) add('1') 
-
-
-def add(x): return(x+x) add('4') 
-
-
-def add(x): return(x+x) add(2) 
-
-Correct
-16.
-Question 16
-What method organizes the elements in a given list in a specific descending or ascending order?
-
-1 / 1 point
-
-join()
-
-
-split()
-
-
-replace()
-
-
-sort()
-
-Correct
-17.
-Question 17
-What segment of code would output the following?
-
+_**Question 17**_
+_**What segment of code would output the following?**_
+```
 3
-
 6
-
 9
+```
+* **A=[1,2,3] for a in A: print(3*a) **
+* A=[1,2,3] for a in A: print(2*a) 
+* A=['1','2','3'] for a in A: print(2*a) 
 
-1 / 1 point
+***
 
-A=[1,2,3] for a in A: print(3*a) 
-
-
-A=[1,2,3] for a in A: print(2*a) 
-
-
-A=['1','2','3'] for a in A: print(2*a) 
-
-Correct
-18.
-Question 18
-What code segment would output the following?
-
+_**Question 18**_
+_**What code segment would output the following?**_
+```
 2
+```
+* for i in range(1,5): if (i!=1): print(i)
+* for i in range(1,5): if (i!=2): print(i)
+* **for i in range(1,5): if (i==2): print(i)**
 
-1 / 1 point
+***
 
-for i in range(1,5): if (i!=1): print(i)
-
-
-for i in range(1,5): if (i!=2): print(i)
-
-
-for i in range(1,5): if (i==2): print(i)
-
-Correct
-19.
-Question 19
-What is the width of the rectangle in the class Rectangle?
-
+_**Question 19**_
+_**What is the width of the rectangle in the class Rectangle?**_
+```
 class Rectangle(object): def __init__(self,width=2,height =3,color='r'): self.height=height self.width=width self.color=color def drawRectangle(self): import matplotlib.pyplot as plt plt.gca().add_patch(plt.Rectangle((0, 0),self.width, self.height ,fc=self.color)) plt.axis('scaled') plt.show() 
+```
+* 0
+* **2**
+* 3
 
-1 / 1 point
+***
 
-0
+_**Question 20**_
+_**What line of code would produce the following: array([0, 0, 0, 0, 0]) ?**_
+* a=np.array([0,1,0,1,0]) b=np.array([1,0,1,0,1]) a-b
+* **a=np.array([0,1,0,1,0]) b=np.array([1,0,1,0,1]) a*b**
+* a=np.array([0,1,0,1,0]) b=np.array([1,0,1,0,1]) a+b
 
+***
 
-2
-
-
-3
-
-Correct
-20.
-Question 20
-What line of code would produce the following: array([0, 0, 0, 0, 0]) ?
-
-1 / 1 point
-
-a=np.array([0,1,0,1,0]) b=np.array([1,0,1,0,1]) a-b
-
-
-a=np.array([0,1,0,1,0]) b=np.array([1,0,1,0,1]) a*b
-
-
-a=np.array([0,1,0,1,0]) b=np.array([1,0,1,0,1]) a+b
-
-Correct
-21.
-Question 21
-What is the result of the following lines of code?
-
+_**Question 21**_
+_**What is the result of the following lines of code?**_
+```
  a=np.array([10,9,8,7,6]) a+1
-
-1 / 1 point
-
-array([9, 8, 7, 6, 5])
-
-
-array([101,91,81,71,61])
-
-
-array([11,10,9,8,7])
+```
+* array([9, 8, 7, 6, 5])
+* array([101,91,81,71,61])
+* **array([11,10,9,8,7])**
 
 Correct
 22.
